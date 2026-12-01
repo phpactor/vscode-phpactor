@@ -146,7 +146,7 @@
         "eslint": "^8.51.0",
         "eslint-config-prettier": "^10.0.0",
         "eslint-plugin-jsdoc": "^65.0.0",
-        "glob": "^13.0.0",
+        "glob": "^14.0.6",
         "mocha": "^12.0.0",
         "ovsx": "^1.0.0",
         "prettier": "3.5.3",
